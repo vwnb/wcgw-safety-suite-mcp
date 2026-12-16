@@ -1,5 +1,7 @@
 # WCGW Safety Suite MCP
 
+[![HOL Guard](https://hol.org/api/registry/badges/plugin?slug=vwnb%2Fwcgw-safety-suite-mcp&metric=release&format=svg)](https://hol.org/registry/plugins/vwnb%2Fwcgw-safety-suite-mcp?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=vwnb%2Fwcgw-safety-suite-mcp&ref=plugin-author-3e1624e5)
+
 Public MCP connection surface for WCGW Safety Suite. This repository contains install metadata, discovery documents, and a thin local JSON-RPC proxy. The hosted service owns authentication and all product functionality.
 
 This repository is published by WCGW Software and does not contain WCGW Safety Suite domain logic, evaluation rules, standards content, workflow skills, database schema, seeds, or credentials.
