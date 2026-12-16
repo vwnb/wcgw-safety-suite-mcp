@@ -30,8 +30,6 @@ Use the included `.mcp.json` with an MCP client that supports HTTP OAuth:
 }
 ```
 
-Do not place a bearer token, refresh token, or WCGW password in this file or in source control.
-
 ## Discovery
 
 - `server.json`: MCP registry manifest

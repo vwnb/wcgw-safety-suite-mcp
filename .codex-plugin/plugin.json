@@ -14,7 +14,13 @@
     ],
     "termsOfServiceURL": "https://wcgw.world/terms/",
     "privacyPolicyURL": "https://wcgw-safety-ui.vercel.app/",
-    "capabilities": []
+    "capabilities": [
+      "reconnect_wcgw",
+      "get_graph_completeness",
+      "run_graph_query",
+      "evaluate_work_item",
+      "list_my_projects"
+    ]
   },
   "name": "wcgw-safety-suite",
   "version": "1.0.6",
