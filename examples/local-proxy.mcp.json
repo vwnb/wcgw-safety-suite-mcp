@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wcgw": {
+      "type": "http",
+      "url": "http://127.0.0.1:3000/mcp",
+      "oauth": {
+        "clientId": "3TVAgIdtz8vaBOal0M9TMpGbX4BuqqK1"
+      }
+    }
+  }
+}

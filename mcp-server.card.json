@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.vwnb/wcgw.world",
+  "version": "1.0.6",
+  "title": "WCGW Safety Suite",
+  "description": "Manage functional-safety requirements, engineering work items, and lifecycle traceability.",
+  "websiteUrl": "https://wcgw.world/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wcgw-safety-suite.vercel.app/wcgwmcp"
+    }
+  ]
+}

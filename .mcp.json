@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wcgw": {
+      "type": "http",
+      "url": "https://wcgw-safety-suite.vercel.app/wcgwmcp",
+      "oauth": {
+        "clientId": "3TVAgIdtz8vaBOal0M9TMpGbX4BuqqK1"
+      }
+    }
+  }
+}

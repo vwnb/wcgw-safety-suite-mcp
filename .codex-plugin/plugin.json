@@ -1,0 +1,33 @@
+{
+  "interface": {
+    "displayName": "WCGW Safety Suite",
+    "shortDescription": "Safety requirements tracking",
+    "longDescription": "For functional-safety engineers managing requirements, engineering work items, and lifecycle traceability in WCGW Safety Suite. Find projects and work items, inspect links between engineering artifacts, and review traceability gaps. Access is tied to your WCGW account. Engineering teams remain responsible for safety decisions and compliance assessments.",
+    "developerName": "WCGW Software",
+    "category": "Developer Tools",
+    "websiteURL": "https://wcgw.world/",
+    "supportURL": "https://wcgw.world/contact/",
+    "defaultPrompt": [
+      "List the WCGW projects I belong to.",
+      "List the engineering work items in the sample safety project.",
+      "Which baselines are saved in the sample safety project?"
+    ],
+    "termsOfServiceURL": "https://wcgw.world/terms/",
+    "privacyPolicyURL": "https://wcgw-safety-ui.vercel.app/",
+    "capabilities": []
+  },
+  "name": "wcgw-safety-suite",
+  "version": "1.0.6",
+  "description": "Manage functional-safety requirements, engineering work items, and lifecycle traceability.",
+  "author": {
+    "name": "WCGW Software",
+    "url": "https://wcgw.world/"
+  },
+  "keywords": [
+    "mcp",
+    "functional-safety",
+    "traceability"
+  ],
+  "homepage": "https://wcgw.world/",
+  "mcpServers": "./.mcp.json"
+}

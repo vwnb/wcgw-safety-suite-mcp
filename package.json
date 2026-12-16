@@ -1,0 +1,30 @@
+{
+  "name": "wcgw-safety-suite-mcp",
+  "version": "1.0.6",
+  "private": true,
+  "description": "Public MCP connection surface for WCGW Safety Suite",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "check": "node --check src/proxy.mjs && node --check src/server.mjs && node --check api/index.mjs",
+    "test": "npm run check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vwnb/wcgw-safety-suite-mcp.git"
+  },
+  "homepage": "https://wcgw.world/",
+  "license": "MIT",
+  "author": "WCGW Software",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "streamable-http",
+    "functional-safety",
+    "traceability",
+    "wcgw"
+  ]
+}
