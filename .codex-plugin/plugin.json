@@ -13,7 +13,7 @@
       "Which baselines are saved in the sample safety project?"
     ],
     "termsOfServiceURL": "https://wcgw.world/terms/",
-    "privacyPolicyURL": "https://wcgw-safety-ui.vercel.app/",
+    "privacyPolicyURL": "https://wcgw.world/privacy/",
     "capabilities": [
       "reconnect_wcgw",
       "get_graph_completeness",
@@ -23,7 +23,8 @@
     ]
   },
   "name": "wcgw-safety-suite",
-  "version": "1.0.6",
+  "version": "1.0.7",
+  "license": "MIT",
   "description": "Manage functional-safety requirements, engineering work items, and lifecycle traceability.",
   "author": {
     "name": "WCGW Software",

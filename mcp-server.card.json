@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "io.github.vwnb/wcgw.world",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "title": "WCGW Safety Suite",
   "description": "Manage functional-safety requirements, engineering work items, and lifecycle traceability.",
   "websiteUrl": "https://wcgw.world/",

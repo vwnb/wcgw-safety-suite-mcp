@@ -1,6 +1,6 @@
 {
   "name": "wcgw-safety-suite-mcp",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "private": true,
   "description": "Public MCP connection surface for WCGW Safety Suite",
   "type": "module",
@@ -10,7 +10,8 @@
   "scripts": {
     "start": "node src/server.mjs",
     "check": "node --check src/proxy.mjs && node --check src/server.mjs && node --check api/index.mjs",
-    "test": "npm run check"
+    "check:versions": "node scripts/check-versions.mjs",
+    "test": "npm run check && npm run check:versions"
   },
   "repository": {
     "type": "git",

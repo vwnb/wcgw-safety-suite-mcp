@@ -11,7 +11,7 @@ This repository is published by WCGW Software and does not contain WCGW Safety S
 - Server name: `io.github.vwnb/wcgw.world`
 - MCP URL: `https://wcgw-safety-suite.vercel.app/wcgwmcp`
 - Transport: Streamable HTTP
-- Version: `1.0.6`
+- Version: `1.0.7`
 - Website: https://wcgw.world/
 
 ## Client config
@@ -42,6 +42,16 @@ Use the included `.mcp.json` with an MCP client that supports HTTP OAuth:
 - Hosted server card: https://wcgw-safety-suite.vercel.app/wcgwmcp/server-card
 - Hosted OAuth protected resource metadata: https://wcgw-safety-suite.vercel.app/.well-known/oauth-protected-resource/wcgwmcp
 - Hosted `llms.txt`: https://wcgw-safety-suite.vercel.app/llms.txt
+- HOL plugin card: https://hol.org/registry/plugins/vwnb%2Fwcgw-safety-suite-mcp/.well-known/card.json
+- HOL listing: https://hol.org/registry/plugins/vwnb%2Fwcgw-safety-suite-mcp
+
+## HOL release evidence
+
+The repository-published card is `.well-known/hol-plugin-card.json`; it is self-published and keeps `identity.verified` set to `false`. The HOL listing is the authority for registry-verified owner and release evidence.
+
+After a GitHub Release is published, the pinned `plugin-release.yml` workflow calls the trusted HOL reusable workflow to run the Plugin Kit, publish SARIF where configured, and register release evidence. Repository scans run through the pinned `guarded-repository.yml` workflow with private visibility.
+
+A HOL release attestation records that the published artifacts were scanned and checked under recorded versions; it does not mean the package is vulnerability-free, and packaged runtimes mean the Plugin Kit can build a package, not that each runtime was load-tested.
 
 ## Local loopback proxy
 
@@ -70,7 +80,9 @@ Not included: product source, standards logic, prompts, workflow skills, evaluat
 ## Development
 
 ```sh
-npm run check
+npm ci
+npm test
+npm run check:versions
 ```
 
 No third-party runtime dependencies are required. Node.js 20 or newer is required for `fetch`.

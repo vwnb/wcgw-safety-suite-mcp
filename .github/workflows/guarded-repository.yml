@@ -1,0 +1,20 @@
+name: HOL Guarded Repository
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions: {}
+
+jobs:
+  guarded:
+    uses: hashgraph-online/hol-guard/.github/workflows/guarded-repository.yml@a4eff88843dfda2f366a89cc8433ebd694a36c95
+    with:
+      profile: strict-security
+      min_score: 0
+      fail_on_severity: critical
+      upload_sarif: true
+      visibility: private

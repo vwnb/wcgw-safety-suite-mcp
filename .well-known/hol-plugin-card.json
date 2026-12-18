@@ -1,0 +1,47 @@
+{
+  "schema": "hol.plugin-card.v0-draft",
+  "name": "wcgw-safety-suite",
+  "version": "1.0.7",
+  "description": "Manage functional-safety requirements, engineering work items, and lifecycle traceability.",
+  "license": "MIT",
+  "homepage": "https://wcgw.world/",
+  "identity": {
+    "repository": "vwnb/wcgw-safety-suite-mcp",
+    "verified": false
+  },
+  "capabilities": {
+    "skills": [],
+    "mcpServers": [
+      {
+        "name": "wcgw",
+        "transport": "http"
+      }
+    ],
+    "commands": 0,
+    "agents": 0,
+    "hooks": false
+  },
+  "permissions": {
+    "startsPrograms": [],
+    "networkHosts": [
+      "wcgw-safety-suite.vercel.app"
+    ],
+    "environment": [],
+    "runsHooks": false
+  },
+  "runtimes": [
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "cursor",
+    "vscode",
+    "opencode",
+    "mcp-registry",
+    "agent-plugins"
+  ],
+  "links": {
+    "repository": "https://github.com/vwnb/wcgw-safety-suite-mcp",
+    "listing": "https://hol.org/registry/plugins/vwnb%2Fwcgw-safety-suite-mcp",
+    "holCard": "https://hol.org/registry/plugins/vwnb%2Fwcgw-safety-suite-mcp/.well-known/card.json"
+  }
+}

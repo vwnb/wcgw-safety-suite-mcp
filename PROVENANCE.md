@@ -7,7 +7,7 @@ This repository was separated from the private WCGW Safety Suite product reposit
 ## Public identifiers
 
 - Server: `io.github.vwnb/wcgw.world`
-- Version: `1.0.6`
+- Version: `1.0.7`
 - Hosted MCP URL: `https://wcgw-safety-suite.vercel.app/wcgwmcp`
 - GitHub repository: `vwnb/wcgw-safety-suite-mcp`
 - Website: https://wcgw.world/
@@ -30,5 +30,13 @@ This repository was separated from the private WCGW Safety Suite product reposit
 - Pricing, payment, and billing logic
 - Database schema, seeds, and dumps
 - Secrets and value-bearing environment files
+
+## Release evidence
+
+Release evidence is produced by the pinned GitHub Actions workflows in `.github/workflows/`. Only the trusted HOL reusable workflows are used for attestations because HOL checks GitHub OIDC `job_workflow_ref` and `job_workflow_sha`.
+
+A HOL release attestation covers the recorded commit, manifest digest, release workflow, and Plugin Kit result. It is not a claim that the package is vulnerability-free. Packaged runtimes mean the Plugin Kit can build a package for those runtimes, not that each runtime was load-tested.
+
+The HOL listing is the authority for verified owner and release evidence. Domain proof is a separate challenge for `wcgw.world`; publishing the repository plugin card does not complete it.
 
 The hosted service remains the authoritative source for tool descriptions, authentication challenges, and MCP responses.

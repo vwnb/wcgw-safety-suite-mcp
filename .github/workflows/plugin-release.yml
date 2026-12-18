@@ -1,0 +1,40 @@
+name: HOL Plugin Release
+
+on:
+  release:
+    types:
+      - published
+
+permissions: {}
+
+jobs:
+  release:
+    uses: hashgraph-online/hol-guard/.github/workflows/plugin-release.yml@3a28326dad8c9eebfdc4eb61066db8c4f479f469
+    with:
+      plugin_dir: .
+      profile: default
+      fail_on_severity: critical
+      fail_on_check_errors: true
+      upload_sarif: true
+      visibility: public
+      register_release: true
+      offer_line: true
+
+  summary:
+    needs: release
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Record HOL release evidence
+        run: |
+          {
+            echo "### HOL release evidence"
+            echo "- Score: ${{ needs.release.outputs.score }}"
+            echo "- Check passed: ${{ needs.release.outputs.check_passed }}"
+            echo "- Supported runtimes: ${{ needs.release.outputs.supported_runtimes }}"
+            echo "- SBOM components: ${{ needs.release.outputs.sbom_components }}"
+            echo "- Attestation: ${{ needs.release.outputs.attestation_url }}"
+            echo "- Release status: ${{ needs.release.outputs.release_status }}"
+            echo "- Release URL: ${{ needs.release.outputs.release_url }}"
+          } >> "$GITHUB_STEP_SUMMARY"
