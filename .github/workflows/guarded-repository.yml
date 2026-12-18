@@ -11,6 +11,12 @@ permissions: {}
 
 jobs:
   guarded:
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+      artifact-metadata: write
+      security-events: write
     uses: hashgraph-online/hol-guard/.github/workflows/guarded-repository.yml@a4eff88843dfda2f366a89cc8433ebd694a36c95
     with:
       profile: strict-security

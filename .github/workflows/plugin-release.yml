@@ -9,6 +9,12 @@ permissions: {}
 
 jobs:
   release:
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+      artifact-metadata: write
+      security-events: write
     uses: hashgraph-online/hol-guard/.github/workflows/plugin-release.yml@3a28326dad8c9eebfdc4eb61066db8c4f479f469
     with:
       plugin_dir: .
