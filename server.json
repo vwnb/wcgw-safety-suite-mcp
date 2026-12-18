@@ -4,7 +4,7 @@
   "title": "WCGW Safety Suite - Functional Safety Requirements and Traceability MCP Server",
   "description": "Manage functional-safety requirements and lifecycle traceability.",
   "websiteUrl": "https://wcgw.world/",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "license": "MIT",
   "repository": {
     "url": "https://github.com/vwnb/wcgw-safety-suite-mcp",
