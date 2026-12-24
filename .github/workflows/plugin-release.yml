@@ -15,7 +15,7 @@ jobs:
       attestations: write
       artifact-metadata: write
       security-events: write
-    uses: hashgraph-online/hol-guard/.github/workflows/plugin-release.yml@3a28326dad8c9eebfdc4eb61066db8c4f479f469
+    uses: hashgraph-online/hol-guard/.github/workflows/plugin-release.yml@6da3cd22aa1d7bc0b2e8f20adedcea2c3c3355ce
     with:
       plugin_dir: .
       profile: default
